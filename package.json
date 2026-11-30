@@ -17,11 +17,11 @@
 		"@astrojs/sitemap": "^3.7.6",
 		"@fortawesome/fontawesome-free": "^7.3.1",
 		"astro": "^7.4.13",
-		"sharp": "^0.35.5"
+		"sharp": "^0.35.6"
 	},
 	"devDependencies": {
 		"@astrojs/check": "^0.9.12",
-		"@biomejs/biome": "2.6.8",
+		"@biomejs/biome": "2.6.9",
 		"typescript": "^6.0.3"
 	}
 }
