@@ -26,14 +26,14 @@ const companies = [
 		],
 	},
 	{
-		name: "Snapp!",
-		period: "Jan 2019 - Dec 2025",
-		tagline: "Iran's largest ride-hailing platform, 50M+ users",
-		location: "Tehran, Iran",
+		name: "Baly",
+		period: "Nov 2021 - Dec 2025",
+		tagline: "Iraq's leading ride-hailing super app",
+		location: "Remote, Iraq",
 		roles: [
 			{
-				title: "Senior Cloud Engineer",
-				period: "Oct 2020 - Dec 2025",
+				title: "Software Engineer",
+				period: "Nov 2021 - Dec 2025",
 				bullets: [
 					"Led the design and implementation of a company-wide cloud platform, progressing to lead engineer for platform architecture.",
 					"Engineered Kubernetes operators (CRDs) to automate ArgoCD authentication and authorization.",
@@ -44,6 +44,19 @@ const companies = [
 					"Deployed RabbitMQ and Redis on Kubernetes through their operators and custom resources.",
 					"Sharded the chat-message MongoDB cluster, cutting response time by 50%.",
 				],
+			},
+		],
+	},
+	{
+		name: "Snapp!",
+		period: "Jan 2019 - Oct 2021",
+		tagline: "Iran's largest ride-hailing platform, 50M+ users",
+		location: "Tehran, Iran",
+		roles: [
+			{
+				title: "Senior Cloud Engineer",
+				period: "Oct 2020 - Oct 2021",
+				bullets: [],
 			},
 			{
 				title: "Software Engineer (Shared Services Team)",
@@ -67,8 +80,7 @@ const companies = [
 				bullets: [
 					"Secured and managed a ~$30,000 university research grant to establish the IoT laboratory and launch pilot projects.",
 					"Engineered a custom Reliable Layer-2 Transport Protocol (Stop-and-Wait ARQ with Retry logic) on top of raw NRF radio modules for guaranteed packet delivery.",
-					'Achieved stable performance for 1,000 concurrent IoT devices during load testing of the "Nahal" platform.',
-					"Built a scalable backend connecting 5000+ LoRa nodes for agricultural monitoring, utilizing Sentinel-2 satellite imagery for crop insights.",
+					"Extended the open-source IoT platform Mainflux with microservices in Python and Go that integrate sensors, actuators, and gateways for environmental monitoring.",
 				],
 			},
 		],
@@ -83,7 +95,7 @@ const companies = [
 				period: "Jul 2013 - Mar 2017",
 				bullets: [
 					"Developed a GraphQL API for the IoT Platform, enabling users to filter crop data with different filters.",
-					"Provided a data-processing pipeline using Apache Spark to ingest stock information, deployed on a serverless-like architecture using Docker Swarm.",
+					"Provided a data-processing pipeline using Apache Spark to ingest stock information.",
 				],
 			},
 		],
@@ -99,8 +111,6 @@ const companies = [
 				bullets: [
 					"Achieved an in-application video call solution using WebRTC based on the Pion Framework (Go); one of the earliest adoptions of Pion in the region, handling 1,000 concurrent calls via distributed design.",
 					"Increased application installation rate by 5% through the addition of stable video calling features.",
-					"Configured bare-metal infrastructure, including HPE ProLiant DL380 Gen9 servers with VMware ESXi.",
-					"Deployed services using Docker Swarm across staging and production environments.",
 				],
 			},
 		],
@@ -109,12 +119,12 @@ const companies = [
 ---
 <Layout
 	title="Work Experience - Parham Alvani | Senior Software Engineer"
-	description="Professional experience of Parham Alvani: Senior Software Engineer at AveeHealth, Senior Cloud Engineer at Snapp!, and Software Architect at Amirkabir University IoT Lab."
+	description="Professional experience of Parham Alvani: Senior Software Engineer at AveeHealth, Software Engineer at Baly, and Software Architect at Amirkabir University IoT Lab."
 >
 	<PageHeader
 		eyebrow="Work"
 		title="Experience"
-		lead="A decade of backend, cloud, and platform engineering, from university IoT labs to a ride-hailing platform serving tens of millions of users."
+		lead="A decade of backend, cloud, and platform engineering, from university IoT labs to ride-hailing platforms serving tens of millions of users."
 	/>
 
 	<div class="timeline">
@@ -136,11 +146,13 @@ const companies = [
 									<span>{role.period}</span>
 								</p>
 							)}
-							<ul>
-								{role.bullets.map((b) => (
-									<li>{b}</li>
-								))}
-							</ul>
+							{role.bullets.length > 0 && (
+								<ul>
+									{role.bullets.map((b) => (
+										<li>{b}</li>
+									))}
+								</ul>
+							)}
 						</div>
 					))}
 				</Entry>
