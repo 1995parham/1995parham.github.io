@@ -29,14 +29,20 @@ const companies = [
 		name: "Baly",
 		period: "Nov 2021 - Dec 2025",
 		tagline: "Iraq's leading ride-hailing super app",
-		location: "Remote, Iraq",
+		location: "Remote, UAE",
 		roles: [
 			{
 				title: "Software Engineer",
 				period: "Nov 2021 - Dec 2025",
 				bullets: [
-					"Owned Golchin, which offers every ride to drivers: it finds and ranks nearby drivers over NATS and RabbitMQ. Retired its batch matching.",
+					"Owned Golchin, which offers every ride to drivers, ranking nearby drivers over NATS and RabbitMQ.",
 					"Owned Herald, which delivers ride events to the apps over MQTT (EMQX), Valkey-backed polling, and push.",
+					"Owned the messaging layer: NATS JetStream, Kalagh (ride pushes), and Pushman (iOS Live Activity via APNs).",
+					"Took over Colony (driver locations by H3 hexagon), Garage, and Murche, cutting Murche's p99 from 80 ms to 10 ms.",
+					"Owned Heliograph, the in-app driver-passenger voice call over WebRTC with signaling over MQTT.",
+					"Wrote mast, an open-source Go MQTT broker on NATS JetStream with a Raft quorum; it serves Baly Egypt.",
+					"Streamed app connection events and in-app message analytics to NATS for the data team to load into ClickHouse.",
+					"Designed Iraqi Arabic chat moderation: a word list blocks 212 abusive terms in 20 µs; OpenAI checks only ambiguous words.",
 					"Building the AI offering platform that will serve the data science team's ride-offering model.",
 					"Worked closely with the product team to turn dispatching and messaging requirements into releases.",
 				],
@@ -101,21 +107,6 @@ const companies = [
 				bullets: [
 					"Developed a GraphQL API for the IoT Platform, enabling users to filter crop data with different filters.",
 					"Provided a data-processing pipeline using Apache Spark to ingest stock information.",
-				],
-			},
-		],
-	},
-	{
-		name: "Avidnet",
-		period: "Jun 2014 - May 2016",
-		location: "Tehran, Iran",
-		roles: [
-			{
-				title: "Software Engineer (part-time)",
-				period: "Jun 2014 - May 2016",
-				bullets: [
-					"Built in-app video calls on WebRTC with Pion (Go), one of its earliest adoptions in the region, handling 1,000 concurrent calls.",
-					"Increased application installation rate by 5% through the addition of stable video calling features.",
 				],
 			},
 		],
