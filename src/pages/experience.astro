@@ -35,14 +35,10 @@ const companies = [
 				title: "Software Engineer",
 				period: "Nov 2021 - Dec 2025",
 				bullets: [
-					"Led the design and implementation of a company-wide cloud platform, progressing to lead engineer for platform architecture.",
-					"Engineered Kubernetes operators (CRDs) to automate ArgoCD authentication and authorization.",
-					"Led the design of a scalable microservice architecture for a high-volume delivery application, leveraging NATS to handle over 300k messages/sec.",
-					"Implemented KServe and Knative on Kubernetes to build ML pipelines, reducing resource consumption and boosting data gathering by 10%.",
-					"Deployed and managed Kafka on Kubernetes using the Strimzi operator; mentored teams on messaging best practices.",
-					"Implemented monitoring and alerting for real-time application observability using OpenTelemetry.",
-					"Deployed RabbitMQ and Redis on Kubernetes through their operators and custom resources.",
-					"Sharded the chat-message MongoDB cluster, cutting response time by 50%.",
+					"Owned Golchin, which offers every ride to drivers: it finds and ranks nearby drivers over NATS and RabbitMQ. Retired its batch matching.",
+					"Owned Herald, which delivers ride events to the apps over MQTT (EMQX), Valkey-backed polling, and push.",
+					"Building the AI offering platform that will serve the data science team's ride-offering model.",
+					"Worked closely with the product team to turn dispatching and messaging requirements into releases.",
 				],
 			},
 		],
@@ -56,7 +52,16 @@ const companies = [
 			{
 				title: "Senior Cloud Engineer",
 				period: "Oct 2020 - Oct 2021",
-				bullets: [],
+				bullets: [
+					"Led the design and implementation of a company-wide cloud platform, progressing to lead engineer for platform architecture.",
+					"Engineered Kubernetes operators (CRDs) to automate ArgoCD authentication and authorization.",
+					"Led the design of a scalable microservice architecture for a high-volume delivery application, leveraging NATS to handle over 300k messages/sec.",
+					"Implemented KServe and Knative on Kubernetes to build ML pipelines, reducing resource consumption and boosting data gathering by 10%.",
+					"Deployed and managed Kafka on Kubernetes using the Strimzi operator; mentored teams on messaging best practices.",
+					"Implemented monitoring and alerting for real-time application observability using OpenTelemetry.",
+					"Deployed RabbitMQ and Redis on Kubernetes through their operators and custom resources.",
+					"Sharded the chat-message MongoDB cluster, cutting response time by 50%.",
+				],
 			},
 			{
 				title: "Software Engineer (Shared Services Team)",
@@ -109,7 +114,7 @@ const companies = [
 				title: "Software Engineer (part-time)",
 				period: "Jun 2014 - May 2016",
 				bullets: [
-					"Achieved an in-application video call solution using WebRTC based on the Pion Framework (Go); one of the earliest adoptions of Pion in the region, handling 1,000 concurrent calls via distributed design.",
+					"Built in-app video calls on WebRTC with Pion (Go), one of its earliest adoptions in the region, handling 1,000 concurrent calls.",
 					"Increased application installation rate by 5% through the addition of stable video calling features.",
 				],
 			},
@@ -146,13 +151,11 @@ const companies = [
 									<span>{role.period}</span>
 								</p>
 							)}
-							{role.bullets.length > 0 && (
-								<ul>
-									{role.bullets.map((b) => (
-										<li>{b}</li>
-									))}
-								</ul>
-							)}
+							<ul>
+								{role.bullets.map((b) => (
+									<li>{b}</li>
+								))}
+							</ul>
 						</div>
 					))}
 				</Entry>
