@@ -21,6 +21,10 @@ overrides:
   # rolldown's optional WASI binding pins @emnapi/core to 2.0.0-beta.2; it is
   # never installed on the x64/arm64 hosts we build on, so drop it.
   "@rolldown/binding-wasm32-wasi": "-"
+  # svgo 4 (through astro) asks for css-select 6, which brings css-what 7 and domutils 3 with
+  # open advisories. css-select 7 only becomes ESM-only. Remove these when svgo moves.
+  "svgo>css-select": "^7.0.0"
+  "svgo>css-what": "^8.1.0"
 
 # `astro check` (@astrojs/language-server) needs TypeScript's programmatic API,
 # which the native compiler in 7.x does not ship yet. Keep `pnpm update --latest`
